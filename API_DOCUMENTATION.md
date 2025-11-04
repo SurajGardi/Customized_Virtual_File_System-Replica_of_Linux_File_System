@@ -1,6 +1,6 @@
-# Marvellous CVFS - API Documentation
+# Linux CVFS - API Documentation
 
-This document provides detailed API documentation for all functions, structures, and constants in the Marvellous CVFS (Custom Virtual File System).
+This document provides detailed API documentation for all functions, structures, and constants in the Linux CVFS (Custom Virtual File System).
 
 ## Table of Contents
 
@@ -621,4 +621,4 @@ if (fd == ERR_INVALID_PARAMETER) {
 
 ---
 
-This API documentation provides comprehensive information about all functions, structures, and constants in the Marvellous CVFS system. For additional examples and usage patterns, refer to the main README.md file.
+This API documentation provides comprehensive information about all functions, structures, and constants in the Linux CVFS system. For additional examples and usage patterns, refer to the main README.md file.

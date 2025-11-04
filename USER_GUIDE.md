@@ -1,6 +1,6 @@
-# Marvellous CVFS - User Guide
+# Linux CVFS - User Guide
 
-This comprehensive user guide will help you understand and effectively use the Marvellous Custom Virtual File System (CVFS).
+This comprehensive user guide will help you understand and effectively use the Linux Custom Virtual File System (CVFS).
 
 ## Table of Contents
 
@@ -37,27 +37,27 @@ This comprehensive user guide will help you understand and effectively use the M
    You should see the welcome message:
    ```
    ---------------------------------------------------------
-   --------- Marvellous CVFS Started Succesfully ------------
+   --------- Linux CVFS Started Succesfully ------------
    -----------------------------------------------------------
    
-   Marvellous CVFS >
+   Linux CVFS >
    ```
 
 ### First Steps
 
 1. **Get Help**
    ```bash
-   Marvellous CVFS > help
+   Linux CVFS > help
    ```
 
 2. **View Manual Pages**
    ```bash
-   Marvellous CVFS > man creat
+   Linux CVFS > man creat
    ```
 
 3. **Create Your First File**
    ```bash
-   Marvellous CVFS > creat myfile.txt 3
+   Linux CVFS > creat myfile.txt 3
    ```
 
 ## Command Reference
@@ -69,17 +69,17 @@ Displays all available commands and their descriptions.
 
 **Usage:**
 ```bash
-Marvellous CVFS > help
+Linux CVFS > help
 ```
 
 **Output:**
 ```
 ---------------------------------------------------------
------------ Command Manual of Marvellous CVFS -----------
+----------- Command Manual of Linux CVFS -----------
 ---------------------------------------------------------
 man : It is used to display the specific manual page of command
-exit : It is used to terminate the shell of Marvellous CVFS
-clear : It is used to clear the console of Marvellous CVFS
+exit : It is used to terminate the shell of Linux CVFS
+clear : It is used to clear the console of Linux CVFS
 creat : It is used to create new regular file
 unlink : It is used to delete existing file
 stat : It is used to display statistical information about file
@@ -94,9 +94,9 @@ Shows detailed manual page for a specific command.
 
 **Usage:**
 ```bash
-Marvellous CVFS > man creat
-Marvellous CVFS > man write
-Marvellous CVFS > man read
+Linux CVFS > man creat
+Linux CVFS > man write
+Linux CVFS > man read
 ```
 
 **Example Output:**
@@ -116,7 +116,7 @@ Clears the console screen.
 
 **Usage:**
 ```bash
-Marvellous CVFS > clear
+Linux CVFS > clear
 ```
 
 #### `exit`
@@ -124,12 +124,12 @@ Terminates the CVFS shell and returns to the operating system.
 
 **Usage:**
 ```bash
-Marvellous CVFS > exit
+Linux CVFS > exit
 ```
 
 **Output:**
 ```
-Thank you for using Marvellous CVFS
+Thank you for using Linux CVFS
 Deallocating all resources...
 ```
 
@@ -140,7 +140,7 @@ Creates a new regular file with specified permissions.
 
 **Usage:**
 ```bash
-Marvellous CVFS > creat <filename> <permission>
+Linux CVFS > creat <filename> <permission>
 ```
 
 **Parameters:**
@@ -152,13 +152,13 @@ Marvellous CVFS > creat <filename> <permission>
 
 **Examples:**
 ```bash
-Marvellous CVFS > creat document.txt 3
+Linux CVFS > creat document.txt 3
 File is succesfully created with FD : 0
 
-Marvellous CVFS > creat readonly.txt 1
+Linux CVFS > creat readonly.txt 1
 File is succesfully created with FD : 1
 
-Marvellous CVFS > creat writeonly.txt 2
+Linux CVFS > creat writeonly.txt 2
 File is succesfully created with FD : 2
 ```
 
@@ -172,7 +172,7 @@ Lists all files in the system.
 
 **Usage:**
 ```bash
-Marvellous CVFS > ls
+Linux CVFS > ls
 ```
 
 **Example Output:**
@@ -187,12 +187,12 @@ Displays detailed statistical information about a file.
 
 **Usage:**
 ```bash
-Marvellous CVFS > stat <filename>
+Linux CVFS > stat <filename>
 ```
 
 **Example:**
 ```bash
-Marvellous CVFS > stat document.txt
+Linux CVFS > stat document.txt
 ------------ Statistical Information of file -----------
 File name : document.txt
 File size on Disk : 100
@@ -212,12 +212,12 @@ Deletes a file from the system.
 
 **Usage:**
 ```bash
-Marvellous CVFS > unlink <filename>
+Linux CVFS > unlink <filename>
 ```
 
 **Example:**
 ```bash
-Marvellous CVFS > unlink document.txt
+Linux CVFS > unlink document.txt
 Unlink Opertaion is succesfully performed
 ```
 
@@ -232,7 +232,7 @@ Writes data to a file using its file descriptor.
 
 **Usage:**
 ```bash
-Marvellous CVFS > write <file_descriptor>
+Linux CVFS > write <file_descriptor>
 ```
 
 **Process:**
@@ -243,7 +243,7 @@ Marvellous CVFS > write <file_descriptor>
 
 **Example:**
 ```bash
-Marvellous CVFS > write 0
+Linux CVFS > write 0
 Please enter the data that you want to write into the file : 
 Hello, World! This is my first file.
 35 bytes gets succesfully written into the file
@@ -261,7 +261,7 @@ Reads data from a file using its file descriptor.
 
 **Usage:**
 ```bash
-Marvellous CVFS > read <file_descriptor> <size>
+Linux CVFS > read <file_descriptor> <size>
 ```
 
 **Parameters:**
@@ -270,7 +270,7 @@ Marvellous CVFS > read <file_descriptor> <size>
 
 **Example:**
 ```bash
-Marvellous CVFS > read 0 20
+Linux CVFS > read 0 20
 Read operation is successfull
 Data from file is : Hello, World! This is
 ```
@@ -296,13 +296,13 @@ Data from file is : Hello, World! This is
 
 2. **Create a file**
    ```bash
-   Marvellous CVFS > creat tutorial.txt 3
+   Linux CVFS > creat tutorial.txt 3
    File is succesfully created with FD : 0
    ```
 
 3. **Write data to the file**
    ```bash
-   Marvellous CVFS > write 0
+   Linux CVFS > write 0
    Please enter the data that you want to write into the file : 
    This is my tutorial file.
    25 bytes gets succesfully written into the file
@@ -310,14 +310,14 @@ Data from file is : Hello, World! This is
 
 4. **Read data from the file**
    ```bash
-   Marvellous CVFS > read 0 25
+   Linux CVFS > read 0 25
    Read operation is successfull
    Data from file is : This is my tutorial file.
    ```
 
 5. **Check file statistics**
    ```bash
-   Marvellous CVFS > stat tutorial.txt
+   Linux CVFS > stat tutorial.txt
    ------------ Statistical Information of file -----------
    File name : tutorial.txt
    File size on Disk : 100
@@ -330,25 +330,25 @@ Data from file is : Hello, World! This is
 
 6. **List all files**
    ```bash
-   Marvellous CVFS > ls
+   Linux CVFS > ls
    tutorial.txt
    ```
 
 7. **Delete the file**
    ```bash
-   Marvellous CVFS > unlink tutorial.txt
+   Linux CVFS > unlink tutorial.txt
    Unlink Opertaion is succesfully performed
    ```
 
 8. **Verify deletion**
    ```bash
-   Marvellous CVFS > ls
+   Linux CVFS > ls
    (no output - file deleted)
    ```
 
 9. **Exit the system**
    ```bash
-   Marvellous CVFS > exit
+   Linux CVFS > exit
    ```
 
 ### Tutorial 2: Working with Multiple Files
@@ -359,19 +359,19 @@ Data from file is : Hello, World! This is
 
 1. **Create multiple files**
    ```bash
-   Marvellous CVFS > creat readme.txt 3
+   Linux CVFS > creat readme.txt 3
    File is succesfully created with FD : 0
    
-   Marvellous CVFS > creat config.txt 1
+   Linux CVFS > creat config.txt 1
    File is succesfully created with FD : 1
    
-   Marvellous CVFS > creat temp.txt 2
+   Linux CVFS > creat temp.txt 2
    File is succesfully created with FD : 2
    ```
 
 2. **Write to read-write file**
    ```bash
-   Marvellous CVFS > write 0
+   Linux CVFS > write 0
    Please enter the data that you want to write into the file : 
    This is a readme file.
    22 bytes gets succesfully written into the file
@@ -379,7 +379,7 @@ Data from file is : Hello, World! This is
 
 3. **Try to write to read-only file (should fail)**
    ```bash
-   Marvellous CVFS > write 1
+   Linux CVFS > write 1
    Please enter the data that you want to write into the file : 
    This should fail.
    Error : Unable to write as there is no write permission
@@ -387,7 +387,7 @@ Data from file is : Hello, World! This is
 
 4. **Write to write-only file**
    ```bash
-   Marvellous CVFS > write 2
+   Linux CVFS > write 2
    Please enter the data that you want to write into the file : 
    This is temporary data.
    20 bytes gets succesfully written into the file
@@ -395,20 +395,20 @@ Data from file is : Hello, World! This is
 
 5. **Read from read-write file**
    ```bash
-   Marvellous CVFS > read 0 22
+   Linux CVFS > read 0 22
    Read operation is successfull
    Data from file is : This is a readme file.
    ```
 
 6. **Try to read from write-only file (should fail)**
    ```bash
-   Marvellous CVFS > read 2 20
+   Linux CVFS > read 2 20
    Error : Unable to redad as there is no read permission
    ```
 
 7. **List all files**
    ```bash
-   Marvellous CVFS > ls
+   Linux CVFS > ls
    readme.txt
    config.txt
    temp.txt
@@ -422,31 +422,31 @@ Data from file is : Hello, World! This is
 
 1. **Create files up to the limit (5 files)**
    ```bash
-   Marvellous CVFS > creat file1.txt 3
+   Linux CVFS > creat file1.txt 3
    File is succesfully created with FD : 0
    
-   Marvellous CVFS > creat file2.txt 3
+   Linux CVFS > creat file2.txt 3
    File is succesfully created with FD : 1
    
-   Marvellous CVFS > creat file3.txt 3
+   Linux CVFS > creat file3.txt 3
    File is succesfully created with FD : 2
    
-   Marvellous CVFS > creat file4.txt 3
+   Linux CVFS > creat file4.txt 3
    File is succesfully created with FD : 3
    
-   Marvellous CVFS > creat file5.txt 3
+   Linux CVFS > creat file5.txt 3
    File is succesfully created with FD : 4
    ```
 
 2. **Try to create a 6th file (should fail)**
    ```bash
-   Marvellous CVFS > creat file6.txt 3
+   Linux CVFS > creat file6.txt 3
    Error : Unable to create file as there is no Inodes
    ```
 
 3. **Test file size limit**
    ```bash
-   Marvellous CVFS > write 0
+   Linux CVFS > write 0
    Please enter the data that you want to write into the file : 
    This is a very long string that exceeds the maximum file size limit of 100 bytes and should cause an error when we try to write it to the file system.
    Error : Insufficient space in tha data block for the file
@@ -454,7 +454,7 @@ Data from file is : Hello, World! This is
 
 4. **Write within limits**
    ```bash
-   Marvellous CVFS > write 0
+   Linux CVFS > write 0
    Please enter the data that you want to write into the file : 
    Short text.
    11 bytes gets succesfully written into the file
@@ -576,11 +576,11 @@ unlink test3.txt
 
 **Example:**
 ```bash
-Marvellous CVFS > creatt file.txt 3
+Linux CVFS > creatt file.txt 3
 Coomand not found...
 Please refer Help option or use man command
 
-Marvellous CVFS > help
+Linux CVFS > help
 # Shows correct commands
 ```
 
@@ -594,11 +594,11 @@ Marvellous CVFS > help
 
 **Example:**
 ```bash
-Marvellous CVFS > creat file.txt 5
+Linux CVFS > creat file.txt 5
 Error : Invalid parameters for the function
 Please check Man page for more details
 
-Marvellous CVFS > man creat
+Linux CVFS > man creat
 # Shows valid permissions: 1, 2, 3
 ```
 
@@ -612,19 +612,19 @@ Marvellous CVFS > man creat
 
 **Example:**
 ```bash
-Marvellous CVFS > creat demo.txt 3
+Linux CVFS > creat demo.txt 3
 File is succesfully created with FD : 0
 
-Marvellous CVFS > creat demo.txt 3
+Linux CVFS > creat demo.txt 3
 Error : Unable to create file as file is already existing
 
-Marvellous CVFS > ls
+Linux CVFS > ls
 demo.txt
 
-Marvellous CVFS > unlink demo.txt
+Linux CVFS > unlink demo.txt
 Unlink Opertaion is succesfully performed
 
-Marvellous CVFS > creat demo.txt 3
+Linux CVFS > creat demo.txt 3
 File is succesfully created with FD : 0
 ```
 
@@ -638,20 +638,20 @@ File is succesfully created with FD : 0
 
 **Example:**
 ```bash
-Marvellous CVFS > ls
+Linux CVFS > ls
 file1.txt
 file2.txt
 file3.txt
 file4.txt
 file5.txt
 
-Marvellous CVFS > creat newfile.txt 3
+Linux CVFS > creat newfile.txt 3
 Error : Unable to create file as there is no Inodes
 
-Marvellous CVFS > unlink file1.txt
+Linux CVFS > unlink file1.txt
 Unlink Opertaion is succesfully performed
 
-Marvellous CVFS > creat newfile.txt 3
+Linux CVFS > creat newfile.txt 3
 File is succesfully created with FD : 0
 ```
 
@@ -665,15 +665,15 @@ File is succesfully created with FD : 0
 
 **Example:**
 ```bash
-Marvellous CVFS > stat myfile.txt
+Linux CVFS > stat myfile.txt
 Actual File size : 95
 
-Marvellous CVFS > write 0
+Linux CVFS > write 0
 Please enter the data that you want to write into the file : 
 This is a very long string that will exceed the remaining space.
 Error : Insufficient space in tha data block for the file
 
-Marvellous CVFS > write 0
+Linux CVFS > write 0
 Please enter the data that you want to write into the file : 
 Short.
 5 bytes gets succesfully written into the file
@@ -790,4 +790,4 @@ stat filename.txt  # Check current size
 
 ---
 
-This user guide provides comprehensive information for using the Marvellous CVFS system effectively. For technical details, refer to the API Documentation and Architecture Documentation.
+This user guide provides comprehensive information for using the Linux CVFS system effectively. For technical details, refer to the API Documentation and Architecture Documentation.
